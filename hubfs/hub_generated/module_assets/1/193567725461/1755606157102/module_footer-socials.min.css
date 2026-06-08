@@ -1,0 +1,33 @@
+.hs-social-wrapper .title {
+    font-family: var(--secondary_font);
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 0;
+    line-height: 18px;
+    margin-bottom: 12px;
+    text-transform: uppercase
+}
+
+.hs-social-wrapper ul {
+    display: flex;
+    flex-wrap: wrap;
+    list-style: none;
+    margin: 0;
+    padding: 0
+}
+
+.hs-social-wrapper ul li {
+    line-height: 0
+}
+
+.hs-social-wrapper ul li:not(:last-child) {
+    margin-right: 12px
+}
+
+.hs-social-wrapper ul li a {
+    display: inline-block
+}
+
+.hs-social-wrapper ul li svg path {
+    transition: all .3s ease
+}
